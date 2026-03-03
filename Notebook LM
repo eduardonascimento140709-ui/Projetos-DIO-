@@ -1,1 +1,4 @@
-https://notebooklm.google.com/notebook/e01084f5-eeb0-4a74-89b8-966e1463c88b
+git init
+git add .
+git commit -m "Primeiro commit - Projeto Notebook LM"
+
